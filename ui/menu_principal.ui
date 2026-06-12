@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ============================================================================
+   ESTILO PROFESIONAL PARA VISTA DE OBJETOS (EDICIÓN LIGHT PREMIUM)
+   ============================================================================ */
+
+QTreeView, QListView, QTreeWidget {
+    background-color: #F8FAFC;          /* Fondo limpio con un toque frío (Slate 50) */
+    alternate-background-color: #F1F5F9; /* Fila alterna para mejorar lectura (Slate 100) */
+    color: #0F172A;                     /* Texto principal casi negro, muy legible (Slate 900) */
+    font-size: 16pt;                    /* Tamaño de fuente solicitado */
+    font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif;
+    border: 1px solid #E2E8F0;          /* Borde ultra delgado y sutil */
+    border-radius: 6px;                 /* Esquinas ligeramente suavizadas */
+    padding: 4px;
+    show-decoration-selected: 1;        /* Asegura que la selección cubra toda la fila */
+}
+
+/* --- Elementos de la Lista (Filas) --- */
+QTreeView::item, QListView::item {
+    padding: 8px 12px;                  /* Mayor espacio para un look &quot;aireado&quot; y moderno */
+    color: #334155;                     /* Texto secundario elegante */
+    border-bottom: 1px solid #F1F5F9;   /* Separador imperceptible pero efectivo */
+}
+
+/* --- Estado: Al pasar el cursor (Hover) --- */
+QTreeView::item:hover, QListView::item:hover {
+    background-color: #E2E8F0;          /* Gris intermedio suave */
+    color: #0F172A;                     /* Texto resalta */
+    border-radius: 4px;                 /* Efecto de cápsula al pasar el mouse */
+}
+
+/* --- Estado: Seleccionado Activo (Ej. tu elemento QMenu) --- */
+QTreeView::item:selected, QListView::item:selected {
+    background-color: #2563EB;          /* Azul Corporativo Premium (Royal Blue) */
+    color: #FFFFFF;                     /* Texto en blanco puro */
+    font-weight: 500;                   /* Peso medio para denotar selección */
+    border-radius: 4px;                 /* Mantiene la estética de cápsula */
+}
+
+/* --- Estado: Seleccionado pero Ventana Inactiva --- */
+QTreeView::item:selected:!active, QListView::item:selected:!active {
+    background-color: #CBD5E1;          /* Gris neutro apagado */
+    color: #1E293B;
+    border-radius: 4px;
+}
+
+/* --- Ramificaciones/Flechas del Árbol (Si aplica para la jerarquía) --- */
+QTreeView::branch {
+    background: transparent;
+}
+QTreeView::branch:has-children:!has-siblings:closed,
+QTreeView::branch:closed:has-children:has-siblings {
+    image: url(arrow_right.png);         /* Opcional: Icono de flecha minimalista */
+}
+QTreeView::branch:open:has-children:!has-siblings,
+QTreeView::branch:open:has-children:has-siblings {
+    image: url(arrow_down.png);          /* Opcional: Icono de flecha abierta */
+}
+
+/* --- Cabecera de Columnas (Si el widget las muestra) --- */
+QHeaderView::section {
+    background-color: #F1F5F9;
+    color: #64748B;                     /* Texto gris tenue tipo indicador */
+    padding: 10px;
+    font-size: 12pt;
+    font-weight: 600;
+    text-transform: uppercase;          /* Estilo sobrio de ingeniería */
+    border: none;
+    border-bottom: 2px solid #E2E8F0;   /* Línea de división firme con los datos */
+}		</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuInterfaces">
+    <property name="title">
+     <string>Interfaces</string>
+    </property>
+    <widget class="QMenu" name="menubasicos">
+     <property name="title">
+      <string>basicos</string>
+     </property>
+     <addaction name="Ejercicio1"/>
+     <addaction name="actionEjercicio2"/>
+    </widget>
+    <addaction name="actionSaludo"/>
+    <addaction name="actionCalculadora"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+    <addaction name="menubasicos"/>
+   </widget>
+   <addaction name="menuInterfaces"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionSaludo">
+   <property name="text">
+    <string>Saludo</string>
+   </property>
+  </action>
+  <action name="actionCalculadora">
+   <property name="text">
+    <string>Calculadora</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+  <action name="actionejercicio_1">
+   <property name="text">
+    <string>ejercicio 1</string>
+   </property>
+  </action>
+  <action name="Ejercicio1">
+   <property name="text">
+    <string>ejericio1</string>
+   </property>
+  </action>
+  <action name="actionEjercicio2">
+   <property name="text">
+    <string>ejercicio2</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

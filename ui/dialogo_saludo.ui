@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>saludo</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Estilo para la ventana principal */
+QDialog {
+    background-color: #F8F9FA;
+    font-family: &quot;Segoe UI&quot;, -apple-system, Roboto, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #212529;
+}
+
+/* Etiquetas de texto (Labels) */
+QLabel {
+    color: #495057;
+    font-weight: 500;
+    background: transparent;
+}
+
+/* Campos de texto (Line Edits) */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #CED4DA;
+    border-radius: 6px;
+    padding: 6px 12px;
+    color: #212529;
+    selection-background-color: #007BFF;
+    selection-color: #FFFFFF;
+}
+
+/* Estado de hover (pasar el mouse) en los campos de texto */
+QLineEdit:hover {
+    border: 1px solid #ADB5BD;
+}
+
+/* Estado de foco (cuando el usuario está escribiendo) */
+QLineEdit:focus {
+    border: 2px solid #007BFF;
+    background-color: #FFFFFF;
+}
+
+/* Estado deshabilitado para campos de texto */
+QLineEdit:disabled {
+    background-color: #E9ECEF;
+    color: #6C757D;
+    border: 1px solid #DEE2E6;
+}
+
+/* Botones (Push Buttons) */
+QPushButton {
+    background-color: #007BFF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+/* Botón al pasar el mouse */
+QPushButton:hover {
+    background-color: #0069D9;
+}
+
+/* Botón al hacer clic */
+QPushButton:pressed {
+    background-color: #0056B3;
+}
+
+/* Botón deshabilitado */
+QPushButton:disabled {
+    background-color: #C0D8F3;
+    color: #FFFFFF;
+}
+</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>10</y>
+     <width>381</width>
+     <height>71</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <weight>62</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Como te Llamas ?</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txt_nombre">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>100</y>
+     <width>271</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>18</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_saludar">
+   <property name="geometry">
+    <rect>
+     <x>140</x>
+     <y>160</y>
+     <width>111</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <weight>75</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>saludar</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_saludo">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>220</y>
+     <width>271</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <weight>62</weight>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>...</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
